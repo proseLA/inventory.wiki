@@ -5,8 +5,6 @@ okay silent printing.... first thing, you need 2 files, a private key and public
 
 Code:
 ```
-openssl req -newkey rsa:2048 -nodes -keyout key.pem -x509 -days 365 -out certificate.pem
-//new one
 openssl req -new -newkey rsa:2048 -sha256 -days 1000 -nodes -x509 -keyout server.key -out server.crt
 
 ```
